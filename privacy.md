@@ -24,4 +24,4 @@ We may update our Privacy Policy from time to time. Any changes will be posted o
 
 If you have any questions about this Privacy Policy, please contact us at:
 
-**Email:** todo@email.com
+**Email:** bouldinggames@gmail.com
